@@ -18,3 +18,9 @@ markdown ~ html
     git config user.name "tami"
     git config user.email "tami.schnaiderman@davinci.edu.ar"
 ```
+``` bash
+    git add  <nombre>
+```
+``` bash
+    git commit -m
+```
